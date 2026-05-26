@@ -1,0 +1,16 @@
+{
+  "name": "ai-content-enhancer",
+  "version": "1.0.0",
+  "description": "AI script to generate enhanced UI/UX rich-text HTML content for tour categories using Claude API",
+  "type": "module",
+  "main": "enhance-tour-categories.js",
+  "scripts": {
+    "start": "node --env-file=.env enhance-tour-categories.js",
+    "dev": "node --env-file=.env enhance-tour-categories.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.52.0",
+    "mysql2": "^3.6.3",
+    "dotenv": "^16.4.5"
+  }
+}
